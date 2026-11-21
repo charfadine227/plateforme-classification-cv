@@ -1,0 +1,96 @@
+{
+  "Langages de programmation": {
+    "Python": ["python", "python3"],
+    "R": ["langage r", "r studio", "rstudio"],
+    "Java": ["java"],
+    "JavaScript": ["javascript", "js", "ecmascript"],
+    "TypeScript": ["typescript"],
+    "C++": ["c++", "cpp"],
+    "C#": ["c#", "csharp"],
+    "PHP": ["php"],
+    "Scala": ["scala"],
+    "SQL": ["sql", "t-sql", "pl/sql", "plsql"]
+  },
+  "Data Science & IA": {
+    "Machine Learning": ["machine learning", "apprentissage automatique", "ml"],
+    "Deep Learning": ["deep learning", "apprentissage profond", "réseaux de neurones", "neural networks"],
+    "NLP": ["nlp", "traitement du langage naturel", "natural language processing", "tal"],
+    "Computer Vision": ["computer vision", "vision par ordinateur"],
+    "Statistiques": ["statistiques", "statistics", "statistique", "analyse statistique"],
+    "Scikit-learn": ["scikit-learn", "sklearn", "scikit learn"],
+    "TensorFlow": ["tensorflow"],
+    "Keras": ["keras"],
+    "PyTorch": ["pytorch", "torch"],
+    "Pandas": ["pandas"],
+    "NumPy": ["numpy"],
+    "Matplotlib": ["matplotlib", "seaborn"],
+    "LLM": ["llm", "large language model", "gpt", "transformers", "hugging face", "huggingface"],
+    "Data Visualisation": ["data visualisation", "data visualization", "dataviz", "visualisation de données"]
+  },
+  "Big Data": {
+    "Hadoop": ["hadoop", "hdfs", "mapreduce"],
+    "Spark": ["spark", "pyspark", "apache spark"],
+    "Kafka": ["kafka"],
+    "Hive": ["hive"],
+    "Airflow": ["airflow"],
+    "ETL": ["etl", "pipeline de données", "data pipeline"]
+  },
+  "Bases de données": {
+    "MongoDB": ["mongodb", "mongo"],
+    "MySQL": ["mysql"],
+    "PostgreSQL": ["postgresql", "postgres"],
+    "Oracle": ["oracle"],
+    "Cassandra": ["cassandra"],
+    "Redis": ["redis"],
+    "NoSQL": ["nosql"]
+  },
+  "BI & Analyse": {
+    "Power BI": ["power bi", "powerbi"],
+    "Tableau": ["tableau software", "tableau desktop"],
+    "Excel": ["excel", "microsoft excel"],
+    "Business Intelligence": ["business intelligence", "informatique décisionnelle"]
+  },
+  "Développement Web": {
+    "HTML": ["html", "html5"],
+    "CSS": ["css", "css3", "tailwind", "bootstrap"],
+    "React": ["react", "reactjs", "react.js"],
+    "Angular": ["angular"],
+    "Vue.js": ["vue", "vuejs", "vue.js"],
+    "Node.js": ["node.js", "nodejs", "node"],
+    "Express": ["express", "express.js"],
+    "Django": ["django"],
+    "Flask": ["flask"],
+    "FastAPI": ["fastapi"],
+    "Laravel": ["laravel"],
+    "Spring Boot": ["spring boot", "spring"],
+    "API REST": ["api rest", "rest api", "restful", "api"]
+  },
+  "Cloud & DevOps": {
+    "Docker": ["docker"],
+    "Kubernetes": ["kubernetes", "k8s"],
+    "Git": ["git", "github", "gitlab"],
+    "Linux": ["linux", "ubuntu", "bash", "shell"],
+    "AWS": ["aws", "amazon web services"],
+    "Azure": ["azure"],
+    "GCP": ["gcp", "google cloud"],
+    "CI/CD": ["ci/cd", "jenkins", "github actions"]
+  },
+  "Finance & Comptabilité": {
+    "Comptabilité": ["comptabilité", "comptable", "accounting"],
+    "Fiscalité": ["fiscalité", "fiscal", "tva"],
+    "Audit": ["audit", "auditeur"],
+    "Contrôle de gestion": ["contrôle de gestion", "controle de gestion"],
+    "Sage": ["sage"],
+    "SAP": ["sap"]
+  },
+  "Gestion & Soft skills": {
+    "Gestion de projet": ["gestion de projet", "project management", "chef de projet"],
+    "Agile / Scrum": ["agile", "scrum", "kanban"],
+    "Communication": ["communication"],
+    "Travail en équipe": ["travail en équipe", "teamwork", "esprit d'équipe"],
+    "Leadership": ["leadership"],
+    "Anglais": ["anglais", "english"],
+    "Français": ["français", "french"],
+    "Arabe": ["arabe", "arabic"]
+  }
+}

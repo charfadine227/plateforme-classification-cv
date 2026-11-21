@@ -1,0 +1,13 @@
+Ibrahim Garba
+ibrahim.garba@email.com | +227 96 55 44 33
+PROFILE
+Junior data analyst with a strong interest in machine learning and business intelligence.
+SKILLS
+Python, Pandas, Matplotlib, SQL, PostgreSQL, Excel, Power BI, Statistics
+EXPERIENCE
+Data Analyst Intern - Bank of Africa (2024 - 2025)
+- Built Power BI dashboards for the sales team
+EDUCATION
+Bachelor in Computer Science - Université de Niamey (2021 - 2024)
+LANGUAGES
+French, English

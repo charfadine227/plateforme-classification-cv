@@ -1,0 +1,13 @@
+Omar Tahiri
+omar.tahiri@email.com | 06 77 88 99 00 | Fès
+PROFIL
+Développeur back-end Python avec 3 ans d'expérience.
+COMPÉTENCES
+Python, Django, FastAPI, PostgreSQL, Docker, Git, HTML, CSS, notions de JavaScript
+EXPÉRIENCE PROFESSIONNELLE
+Développeur Back-end - Startup FinTech (2022 - présent)
+- Conception d'API REST pour une plateforme de paiement
+FORMATION
+Licence Professionnelle en Développement Informatique - FST Fès (2019 - 2022)
+LANGUES
+Français, Arabe, Anglais

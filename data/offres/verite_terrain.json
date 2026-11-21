@@ -1,0 +1,16 @@
+{
+  "_explication": "Pertinence attendue de chaque CV pour chaque offre, jugée à la main : 2 = très pertinent, 1 = partiellement pertinent, 0 (ou absent) = pas pertinent.",
+  "OFF-001": {
+    "cv_amina_issoufou.pdf": 2, "cv_hassan_mahamadou.docx": 2, "cv_salma_idrissi.pdf": 2,
+    "cv_ibrahim_garba.txt": 1, "cv_youssef_benali.pdf": 1
+  },
+  "OFF-002": {
+    "cv_moussa_abdou.docx": 2, "cv_omar_tahiri.txt": 1
+  },
+  "OFF-003": {
+    "cv_youssef_benali.pdf": 2, "cv_hassan_mahamadou.docx": 1, "cv_aicha_souley.pdf": 1
+  },
+  "OFF-004": {
+    "cv_fatima_zahra.docx": 2, "cv_aicha_souley.pdf": 1, "cv_karim_elfassi.docx": 1
+  }
+}

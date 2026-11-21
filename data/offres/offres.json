@@ -1,0 +1,38 @@
+[
+  {
+    "id": "OFF-001",
+    "titre": "Data Scientist Junior",
+    "entreprise": "DataNova (Casablanca)",
+    "description": "Nous recherchons un Data Scientist pour concevoir des modèles de machine learning et de NLP sur des données clients. Vous travaillerez avec Python, Pandas, Scikit-learn et SQL, et participerez au déploiement des modèles avec Docker. Une première expérience avec Spark ou le Deep Learning (TensorFlow ou PyTorch) est un plus.",
+    "competences_requises": ["Python", "Machine Learning", "SQL", "Pandas", "Scikit-learn", "NLP", "Docker"],
+    "experience_min": 1,
+    "niveau_etudes_min": 5
+  },
+  {
+    "id": "OFF-002",
+    "titre": "Développeur Full Stack JavaScript",
+    "entreprise": "WebAtlas (Rabat)",
+    "description": "Développement d'applications web avec React côté front et Node.js / Express côté back. Conception d'API REST, base de données MongoDB, versionnement avec Git. Méthodologie Agile Scrum.",
+    "competences_requises": ["JavaScript", "React", "Node.js", "Express", "MongoDB", "API REST", "Git"],
+    "experience_min": 2,
+    "niveau_etudes_min": 3
+  },
+  {
+    "id": "OFF-003",
+    "titre": "Data Engineer Big Data",
+    "entreprise": "Sahel Analytics (Niamey)",
+    "description": "Mise en place de pipelines ETL et traitement de gros volumes de données avec Spark, Kafka et Hadoop. Orchestration avec Airflow, stockage NoSQL (MongoDB, Cassandra), déploiement sur le cloud AWS. Bonne maîtrise de Python et SQL.",
+    "competences_requises": ["Python", "SQL", "Spark", "Kafka", "Hadoop", "Airflow", "ETL", "NoSQL", "AWS"],
+    "experience_min": 2,
+    "niveau_etudes_min": 5
+  },
+  {
+    "id": "OFF-004",
+    "titre": "Comptable Confirmé",
+    "entreprise": "Cabinet Ténéré Conseil",
+    "description": "Tenue de la comptabilité générale, déclarations fiscales (TVA), préparation des bilans et participation aux missions d'audit. Maîtrise de Sage et d'Excel exigée.",
+    "competences_requises": ["Comptabilité", "Fiscalité", "Audit", "Sage", "Excel"],
+    "experience_min": 3,
+    "niveau_etudes_min": 3
+  }
+]
