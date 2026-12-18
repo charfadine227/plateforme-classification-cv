@@ -6,6 +6,7 @@ Lancer depuis la racine du projet :
 """
 from pathlib import Path
 import html
+import importlib.util
 import json
 import os
 import subprocess
@@ -400,7 +401,13 @@ with onglet_class:
     else:
         k1, k2 = st.columns([2, 1])
         offre = k1.selectbox("Offre", offres, format_func=lambda o: f"{o['_id']} · {o['titre']}")
-        methode = k2.selectbox("Méthode", list(METHODES), format_func=lambda m: METHODES[m])
+        # Sans sentence-transformers (version en ligne), seules les méthodes sans modèle de langue sont proposées
+        embeddings_ok = importlib.util.find_spec("sentence_transformers") is not None
+        methodes_dispo = list(METHODES) if embeddings_ok else ["hybride_tfidf", "tfidf"]
+        methode = k2.selectbox("Méthode", methodes_dispo, format_func=lambda m: METHODES[m])
+        if not embeddings_ok:
+            st.caption("Version en ligne : le modèle d'embeddings n'est pas installé, le score hybride "
+                       "utilise la similarité TF-IDF. Installation complète : requirements-mac.txt.")
 
         poids = dict(POIDS_PAR_DEFAUT)
         if methode.startswith("hybride"):
